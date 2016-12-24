@@ -14,13 +14,13 @@ Mass Based Espresso Order Of Build
         the mail from Microchip for signal conditioning
 
 3. PID loop
-        Will be testing this 23/12
+        Will be testing this 23/12 - 25/12
 
 4. Load cell HX711
-        Will be building and testing hardware and software 23/12
+        Will be building and testing hardware and software 23/12 - 25/12
 
 5. PS2505 switch sensing
-        Ordered some piggyback blade connectors to do this 23/12
+        Ordered some piggyback blade connectors, waiting for delivery
 
 6. I2C bus
         Not yet tested
